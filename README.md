@@ -57,7 +57,7 @@ does not by itself make any organization compliant with any law.
 ## Quick start
 
 ```bash
-cd project84-privacy-compliance-platform
+cd privacy-compliance-platform
 python3 -m privacy_compliance demo
 python3 -m privacy_compliance dashboard
 python3 -m unittest discover -s tests -v
@@ -178,4 +178,4 @@ MIT — see [LICENSE](LICENSE).
 
 ![Privacy Compliance Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=privacy-compliance-platform&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
